@@ -1,0 +1,24 @@
+#include <iostream>
+using namespace std;
+
+int main() {
+    int numero, suma = 0;
+    
+    cout << "Ingresa un numero: ";
+    cin >> numero;
+    
+    int original = numero;
+    
+    if (numero < 0) {
+        numero = -numero;
+    }
+    
+    while (numero > 0) {
+        suma += numero % 10;  
+        numero /= 10;      
+    }
+    
+    cout << "La suma de los dígitos de " << original << " es: " << suma << endl;
+    
+    return 0;
+}
